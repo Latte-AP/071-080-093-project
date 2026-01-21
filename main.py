@@ -1,0 +1,6 @@
+print("66202040071")
+print("supanat")
+print("66202040080")
+print("arthit")
+print("66202040093")
+print("Domdetsak")
